@@ -1,4 +1,9 @@
- Après mise en commun du thème voulu du site, j’ai  eu à charge la réalisation du wireframe pour la page d’un voyage pour un utilisateur.
+ J’ai préféré, dans ce dossier, mettre plutôt des maquettes très complètes plutôt que toutes les spécifications,
+étant à mes yeux plus visuel et aisé à comprendre.
+Voici donc un exemple des spécifications réalisés pour la page 
+
+
+Après mise en commun du thème voulu du site, j’ai  eu à charge la réalisation du wireframe pour la page d’un voyage pour un utilisateur.
 Pour cela, j’ai utilisé MockFlow, un outil de wireframing en ligne gratuit, qui permet de réaliser rapidement et efficacement des wireframes grâce à ses nombreux outils et options.
 J’ai créé une un nouveau projet dans MockFlow et pour la première page est travaillé sur le wireframe en mobile-first comme étant pensé O’Vacances. 
 On retrouve de gauche à droite la navigation entre les onglets de l’application, les éléments que l’on 
