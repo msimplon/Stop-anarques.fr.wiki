@@ -1,3 +1,6 @@
 Pour mon projet, j'ai utilisé Visual studio code ou VS Code est un éditeur de code open source et gratuit, disposant de nombreuses fonctionnalités qui tendent à rendre la vie du développeur bien plus simple et plus intégrée dans un seul et même outil. 
 
+il est riche en fonctionnalités et prend en charge de nombreux aspects du développement logiciel.
+
 J’ai vraiment pris du plaisir à travailler avec cet éditeur? l’utilisation du terminal et la possibilité de travailler sur plusieurs projets sur une seule et même fenêtre. Il est extensible est permet d’importer des modules.
+
