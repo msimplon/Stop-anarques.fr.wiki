@@ -1,1 +1,1 @@
-c
+Je voudrais exprimer ma reconnaissance envers les apprenants qui m’ont apporté leur soutien moral et intellectuel tout au long de la formation
