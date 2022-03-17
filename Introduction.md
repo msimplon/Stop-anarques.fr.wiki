@@ -1,1 +1,7 @@
-Welcome to the Stop-anarques wiki!
+-	Après un parcours d’études de droit, j’ai souhaité́ me rapprocher de mon parcours initial tout en élargissant mon champ de compétences et participer activement au futur du web, qui de par le dynamisme des contenus, l’interaction utilisateur et l’animation sont des points importants auxquels je souhaitais prendre part. 
+
+-	C’est ainsi que j’ai découvert Simplon et sa formation diplômante de développeur web intensive de 7 mois, où j’ai pu découvrir et apprendre le métier de développeur web via l’intégration HTML/CSS, la programmation avec Javascript, la gestion d’une base de données et la création d’une API, les bonnes pratiques web ; ainsi que gérer un déploiement et réaliser les documents propres à un projet. Et à terme de cette formation, l’apprentissage d’un framework au choix : React, Symfony ou Wordpress d’un mois avant l’étape finale scellant la fin de notre formation.
+
+-	Dans le cadre de la fin de notre formation chez SIMPLON, et en vue du Titre Professionnel Développeur Web & Web Mobile, nous avons dû réaliser individuellement en équipe entre membres de notre promotion notre projet. Le but ? Développer un site web de A à Z, en un mois. Au cours du mois de spécialisation avant le projet, un repo GitHub dédié a été ouvert pour que chaque étudiant de la promo puisse y placer ses idées de projet.
+
+-	Au cours de ce dossier, je vais vous présenter le projet Stop arnaques, une application permettant de dénoncer, alerter, sensibiliser et prévenir les dérives du e-commerce 
