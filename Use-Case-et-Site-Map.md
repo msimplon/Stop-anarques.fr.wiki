@@ -9,4 +9,6 @@ déroulement des actions sur le site :
 
 Le diagramme des Use Case donne une vision d’ensemble des capacités du système et l’interaction avec les acteurs qui l’utilisent. Un cas d’utilisation est une entité cohérente représentant une fonctionnalité visible de l’extérieur. Autrement dit, il présente tous les uses cases, autrement dit les grandes lignes du projet.
 Le consommateur  hérite des cas d’utilisations du visiteur.. 
-La flèche pointillée lie le mot de passe à l'authentification ce qui signifie qu’ils représentent une dépendance à l’authentification 
+La flèche pointillée lie le mot de passe à l'authentification ce qui signifie qu’ils représentent une dépendance à l’authentification. 
+De plus, ce dernier permet en fait de montrer que l’utilisateur ne pourra accéder aux fonctionnalités de l’application que si ce dernier est identifié comme consommateur. Je vais donc vous parler de ces uses cases en donnant brièvement quelques détails :
+
