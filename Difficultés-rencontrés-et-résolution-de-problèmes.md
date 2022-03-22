@@ -1,3 +1,6 @@
+Maintenant que vous avez en tête les grandes lignes de l’analyse de mon projet, je vais désormais vous parler de l’application en elle-même, c’est-à-dire avec les problèmes que j’ai rencontrés et en vous expliquant la solution que j’ai adoptée pour pallier à ces derniers  : 
+
+
 Lors de mon parcours de formation, ma principale difficulté étaient les problèmes basiques de syntaxe en Javascript. En sachant que JavaScript est sensible à la casse, et que la moindre différence dans l'orthographe ou la casse déclenchera une erreur. 
 
 En effet, il est indispensable de s’assurer que le code fonctionne en général, avant de me concentrer sur les problèmes en navigateur-croisé.
