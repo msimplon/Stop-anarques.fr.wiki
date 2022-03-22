@@ -1,10 +1,12 @@
-Grâce aux UML, je peux mettre en forme la conception du projet et les la modifier au fur et à mesure des évolutions et améliorations de mon application.
+
+
+Grâce aux UML, je peux mettre en forme la conception du projet et les la modifier au fur et à mesure des évolutions et améliorations de mon application.. Ce dernier est un langage graphique qui permet de représenter de manière claire et précise, sous forme de modèle objet, d'une part la structure et le
+comportement des processus métiers de l'entreprise, d'autre part des applications ou des composants logiciels. En tant que tel, il facilite la création et la compréhension des logiciels actuels.
 
 
 Ci-dessous quelques exemples de descriptions textuelles que j’ai réalisées dans l’optique de bien planifier le
 déroulement des actions sur le site : 
 
-Le diagramme des Use Case donne une vision d’ensemble des capacités du système et l’interaction avec les acteurs qui l’utilisent. Un cas d’utilisation est une entité cohérente représentant une fonctionnalité visible de l’extérieur.
+Le diagramme des Use Case donne une vision d’ensemble des capacités du système et l’interaction avec les acteurs qui l’utilisent. Un cas d’utilisation est une entité cohérente représentant une fonctionnalité visible de l’extérieur. Autrement dit, il présente tous les uses cases, autrement dit les grandes lignes du projet.
 Le consommateur  hérite des cas d’utilisations du visiteur.. 
 La flèche pointillée lie le mot de passe à l'authentification ce qui signifie qu’ils représentent une dépendance à l’authentification 
-l’UML est un langage de modélisation graphique, on peut mettre en forme la conception du projet. 
