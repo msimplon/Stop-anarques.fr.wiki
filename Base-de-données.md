@@ -4,4 +4,8 @@ Comme indiqué précédemment le but de l'application est d’aider et sensibili
 
 De cette manière, j’ai donc du créer une base de données afin que l’application soit dynamique. L’accès à la rubrique "conseils" de cette application ne sera possible, que si l’utilisateur est membre. Pour cela, j’ai donc créé une page qui n’est ni plus ni moins que la page d’authentificatio
 ![Capture2PNG](https://user-images.githubusercontent.com/94375151/159541311-8e3eaefb-a602-41a7-86ca-effec54c7f6b.PNG)
-n
+
+
+**Expliquer la démarche effectuée **
+Pour cela, j’ai donc interrogé la base de données dans laquelle, j’avais au préalable saisi un ou deux utilisateurs afin que l’application puisse tourner. Pour vérifier cet accès, j’ai donc bien entendu utilisé des requêtes MySQL notamment pour interroger la base de données et plus exactement la table px_utilisateur qui permet de lister les membres de l’entreprise. La requête suivante permet de récupérer les informations de la base
+de données. 
