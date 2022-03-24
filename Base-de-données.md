@@ -7,5 +7,9 @@ De cette manière, j’ai donc du créer une base de données afin que l’appli
 
 
 **Expliquer la démarche effectuée **
+
+SQL (sigle de Structured Query Language, en français => langage de requête structurée) est un langage normalisé servant à exploiter des bases de données relationnelles.
+
+
 Pour cela, j’ai donc interrogé la base de données dans laquelle, j’avais au préalable saisi un ou deux utilisateurs afin que l’application puisse tourner. Pour vérifier cet accès, j’ai donc bien entendu utilisé des requêtes MySQL notamment pour interroger la base de données et plus exactement la table px_utilisateur qui permet de lister les membres de l’entreprise. La requête suivante permet de récupérer les informations de la base
 de données. 
