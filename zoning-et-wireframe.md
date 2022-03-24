@@ -7,7 +7,7 @@ Pour la réalisation de mes zonings et Wireframe, j’ai utilisé Balsamiq, un o
 Le but du zoning 
 Le but du wireframe est donc de définir une structure sans se préoccuper de l’apparence visuelle.
 On retrouve dans la barre de navigation les différentes rubriques de l’application. 
-En version mobile, on retrouve le header avec le titre à gauche et à droite le burger menu a été placé. 
+En version mobile, on retrouve le header avec le titre à gauche et à droite le burger menu a été placé  offrant un flo naturel qu’on retrouve sur la majorité des sites web. 
 Sous la barre de navigation, on retrouve les informations essentielles de la page d'accueil :  titre, actualité, vidéo. 
 
 Enfin, pour assurer ces pratiques, des outils sont mis à disposition comme ceux que je m’apprête à définir : 
