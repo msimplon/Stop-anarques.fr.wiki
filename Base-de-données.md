@@ -8,6 +8,8 @@ De cette manière, j’ai donc du créer une base de données afin que l’appli
 
 **Expliquer la démarche effectuée **
 
+J'ai choisi d’utiliser une base de données MySQL, car c’est une base de données relationnelle qui correspond aux attentes et aux spécificités de notre projet, de par la structure de nos données consistante et normalisée.
+
 SQL (sigle de Structured Query Language, en français => langage de requête structurée) est un langage normalisé servant à exploiter des bases de données relationnelles.
 
 
