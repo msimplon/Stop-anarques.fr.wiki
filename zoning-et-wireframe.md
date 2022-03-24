@@ -4,8 +4,8 @@ Voici donc un exemple des spécifications réalisés pour la page :
 
 
 Pour la réalisation de mes zonings et Wireframe, j’ai utilisé Balsamiq, un outil de wireframing, qui permet de réaliser rapidement et efficacement des wireframes grâce à ses nombreux outils et options.
-Le but du zoning 
-Le but du wireframe est donc de définir une structure sans se préoccuper de l’apparence visuelle.
+Le but du zoning est d'organiser le contenu d'une page web en la divisant en différentes zones. 
+Le but du wireframe est définir les différentes zones de texte ou d'image, l'architecture du site, les composants à intégrer à tel ou tel endroit, etc.
 On retrouve dans la barre de navigation les différentes rubriques de l’application. 
 En version mobile, on retrouve le header avec le titre à gauche et à droite le burger menu a été placé  offrant un flo naturel qu’on retrouve sur la majorité des sites web. 
 Sous la barre de navigation, on retrouve les informations essentielles de la page d'accueil :  titre, actualité, vidéo. 
