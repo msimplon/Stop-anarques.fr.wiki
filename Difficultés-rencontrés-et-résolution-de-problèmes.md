@@ -1,13 +1,11 @@
-Maintenant que vous avez en tête les grandes lignes de l’analyse de mon projet, je vais désormais vous parler de l’application en elle-même, c’est-à-dire avec les problèmes que j’ai rencontrés et en vous expliquant la solution que j’ai adoptée pour pallier à ces derniers  : 
+Maintenant que vous avez en tête les grandes lignes de l’analyse de mon projet, je vais désormais vous parler de l’application en elle-même, c’est-à-dire avec les problèmes que j’ai rencontrés et en vous expliquant la solution que j’ai adoptée pour pallier à ces derniers : 
 
+j'ai dû mener un travail de recherche. J'ai cherché sur Google le terme "Javascript syntaxe Error", les deux premiers résultats étaient "M" et
+"=" puis j'ai exploré la documentation officiel sur developer Mozilla.org qui m'a guidé vers l'onglet résolution Javascript.
 
 Lors de mon parcours de formation, ma principale difficulté étaient les problèmes basiques de syntaxe en Javascript. En sachant que JavaScript est sensible à la casse, et que la moindre différence dans l'orthographe ou la casse déclenchera une erreur. 
 
-En effet, il est indispensable de s’assurer que le code fonctionne en général, avant de me concentrer sur les problèmes en navigateur-croisé.
-
-J’ai fait face à des problèmes basiques de syntaxe et de logique. Pour pallier à cette difficulté, j’ai effectué des recherches dans la documentation officielle de « developer Mozilla.org » qui m’a guidé vers l’onglet résolution JavaScript.
-
-Les erreurs de syntaxe sont les fautes d'orthographe. Elles empêchent réellement le programme de fonctionner ou l'arrêtent en cours de chemin — elles sont accompagnées de messages d’erreur. C'est une erreur très facile à trouver, et le navigateur fournit quelques indices pour en sortir. 
+Les erreurs de syntaxe sont les fautes d'orthographe. Elles empêchent réellement le programme de fonctionner ou l'arrêtent en cours de chemin. Elles sont accompagnées de messages d’erreur. C'est une erreur très facile à trouver, et le navigateur fournit quelques indices pour en sortir. 
 Par exemple, dans ma console : 
 
 Lorsque nous devons utiliser des instructions conditionnelles pour traiter plusieurs conditions, si je risque de ne pas fournir les parenthèses si nécessaire, cela pourrait entrainer des failles de syntaxe.
