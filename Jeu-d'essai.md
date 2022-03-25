@@ -1,3 +1,8 @@
+J’ai mis en place des tests unitaires dans la partie front de l’application afin de vérifier le bon rendu d’un composant, mais aussi de ses
+données suite à une action de l’utilisateur. 
+
+
+
 Le comportement 
 
 Mot de passe pas assez robuste
