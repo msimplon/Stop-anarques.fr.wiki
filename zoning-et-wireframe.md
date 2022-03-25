@@ -10,11 +10,9 @@ On retrouve dans la barre de navigation les différentes rubriques de l’applic
 En version mobile, on retrouve le header avec le titre à gauche et à droite le burger menu a été placé  offrant un flo naturel qu’on retrouve sur la majorité des sites web. 
 Sous la barre de navigation, on retrouve les informations essentielles de la page d'accueil :  titre, actualité, vidéo. 
 
-Enfin, pour assurer ces pratiques, des outils sont mis à disposition comme ceux que je m’apprête à définir : 
+Pour assurer ces réalisations, j’ai consulté les User Stories pour la page en questions pour connaître les informations présentes avec l'outil GitHub. 
 
-Git hub est... 
+GitHub est un site web et un service de cloud qui aide les développeurs à stocker et à gérer leur code. 
 
-J’ai ensuite consulté les User Stories pour la page en questions pour connaître  les informations présentes.
-
-Pour moi il était important d’avoir un aperçue concret de mon application. Pour moi il s’agit d’une des phases les plus  importante du processus de développement. Pour moi cette étape a facilité les phases suivantes. J'ai donc réalisé le mockup de mon application  Cette phase permet de corriger ou valider des choix (techniques, fonctionnels) avant de commencer le développement technique. Cela m’a permit également d’estimer  la durée de conception d’une interface. 
+Pour moi il était important d’avoir un aperçue concret de mon application. Pour moi il s’agit d’une des phases les plus  importante du processus de développement. Pour moi cette étape a facilité les phases suivantes. J'ai donc réalisé le mockup de mon application. Cette phase permet de corriger ou valider des choix (techniques, fonctionnels) avant de commencer le développement technique. Cela m’a permit également d’estimer  la durée de conception d’une interface. 
 
