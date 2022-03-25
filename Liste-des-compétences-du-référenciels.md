@@ -9,7 +9,7 @@ Le développement de l’interface utilisateur est fait avec le framework Angula
 Développer une interface utilisateur web dynamique.
 
 Concevoir une base de données
-La création et / ou matérialisation de ma base de données relationnelle a été faite avec MySQL Worbench. 
+La création et / ou matérialisation de ma base de données relationnelle a été faite avec MySQL. 
 
 Développer des composants d’accès aux données
 
