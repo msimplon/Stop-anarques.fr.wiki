@@ -5,5 +5,13 @@ Ici, les tâches à réaliser sont  priorisées selon leur degré d’importance
 Scrum est une méthode rythmée par des sprints, qui se déroulent généralement entre 2 et 4 semaines. Pour un projet de développement bien cadré, avec peu d’évolutions, Scrum est tout adaptée. Le découpage en sprints courts donne une meilleure visibilité de l'avancée du développement, du respect du planning et de la gestion des risques.
 Personnellement, je me fixais des sprints de 1 semaine pour avancer dans mon projet. 
 
-On peut formaliser ce items sous forme de Users Stories (US). L'US est description simple et compréhensible d’une fonctionnalité. Elles représentent un objectif final exprimé du point de vue de l’utilisateur; elles sont indépendantes. 
-J'ai représenté chaque story par une issue avec un titre et une description. Dans la description j'ai ajouté les tâches à réaliser avec les petites checkbox quand cela était nécessaire. 
+
+
+![kanban](https://user-images.githubusercontent.com/94375151/160114874-d9580f5b-7a55-4aa3-94ce-4809068c550d.PNG)
+
+
+
+
+
+
+
