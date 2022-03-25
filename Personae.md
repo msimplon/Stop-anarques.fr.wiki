@@ -10,5 +10,6 @@ j'ai analysé des informations collectées, c'était un travail certes fastidieu
 
 Ici le persona est jeune : 23 ans et vient d'un milieu modeste  
 
+![Capture persona](https://user-images.githubusercontent.com/94375151/160113793-27006e87-b3af-4413-bb8b-b7b61c90431b.PNG)
 
 
