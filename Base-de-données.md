@@ -1,5 +1,19 @@
 https://www.eewee.fr/postman-cest-quoi/
 
+
+# BACK END PARTIE API : 
+Le but étant d'exposer des services au front afin que le front puisse nous appeler pour récupérer des articles etc. Avec spring je pourrais appeler une méthode Java de l'extérieur grâce au @mapping qui permet de faire la liaison entre le code java qui peut être exécuter et le monde extérieur. 
+Pour faire un appel depuis notre front l'API, l'URL du fetch est fondamentale. Grace a l'uRl, un chemin sera spécifié permettant d'exécuter le bout de code JAVA correspondant, il s'agit donc d'une opération de mapping entre la méthode HTPP et le code java. 
+
+**Annotation :** @mapping 
+
+**Annotation restControleur : **Vient du Framework spring. Très important car l'API sera découpé pour responsabilisé les différentes couches de notre api. un contrôleur permet d'exposer des services au monde extérieur et c'est notre point d'entrée du back-end. Cela permet aux client d'API de nous appeler c'est donc une ouverture vers l'API. C'est donc cela la responsabilité d'un contrôleur. Ca fait partie des dépendances de sping. on vient dire a spring que cette classe est un contrôleur et garce a ac ik va faire des traitements et parmi ces traitements il trouvera des méthodes de mapping. 
+
+@get: pour annoter la méthode et non la class, il fait partie des méthodes de mapping pour chacun des verbes HTTP. Fait partie d'une des dépendances de spring. Pour atteindre la méthode, il faut spécifier le chemin exacte pour que la méthode soit exécuter (entre les parenthèses on spécifie une chaine de caractre qui va etre le chemin a appeler pour atteindre le service)
+
+
+
+
 Comme indiqué précédemment le but de l'application est d’aider et sensibiliser les consommateurs à se préserver des situations litigieuses et à prendre leurs précautions pour éviter les abus de certains professionnels. Enfin, apprendre à déceler les offres trompeuses sur internet.
 De cette manière, j’ai donc du créer une base de données pour que l’application soit dynamique afin de pouvoir la gérer, interagir avec cette base.. L’accès de cette application ne sera possible, que si l’utilisateur est membre. Pour cela, j’ai donc créé une page qui n’est ni plus ni moins que la page d’authentification. 
 
