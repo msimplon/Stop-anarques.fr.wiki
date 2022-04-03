@@ -19,7 +19,23 @@ Pour éviter de telles erreurs de syntaxe, je passais du temps à apprendre les 
  
 Extrait d’une erreur syntaxte en javascript :
 
-https://developer.mozilla.org/enUS/docs/Web/JavaScript/Reference/Errors/Missing_parenthesis_after_condition
+https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Errors/Missing_parenthesis_after_condition
+
+
+
+
+![Capture5PNG](https://user-images.githubusercontent.com/94375151/161422410-9d50caa2-ce3c-4d8a-adbd-7ea43d3b52ca.PNG)
+
+
+![Capture4](https://user-images.githubusercontent.com/94375151/161422412-8c14e4c4-5f4c-4861-859b-1794a0173e35.PNG)
+
+
+![Capture0](https://user-images.githubusercontent.com/94375151/161422414-2a4b5401-a5a0-4502-ba76-332bd0f527ba.PNG)
+
+![Capture3](https://user-images.githubusercontent.com/94375151/161422418-b025e024-79b0-4e16-a2b1-6c5d64907add.PNG)
+
+![Capture1](https://user-images.githubusercontent.com/94375151/161422421-14c3a8b0-1149-4701-a69c-398864546dfb.PNG)
+
 
 
 
