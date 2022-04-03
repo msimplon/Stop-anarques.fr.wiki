@@ -9,9 +9,13 @@ Pour faire un appel depuis notre front l'API, l'URL du fetch est fondamentale. G
 
 **Annotation restControleur : **Vient du Framework spring. Très important car l'API sera découpé pour responsabilisé les différentes couches de notre api. un contrôleur permet d'exposer des services au monde extérieur et c'est notre point d'entrée du back-end. Cela permet aux client d'API de nous appeler c'est donc une ouverture vers l'API. C'est donc cela la responsabilité d'un contrôleur. Ca fait partie des dépendances de spring. on vient dire a spring que cette classe est un contrôleur et garce a ac ik va faire des traitements et parmi ces traitements il trouvera des méthodes de mapping. Nous somme dans le point d'entrée d'une API. Le contrôleur est la première partie de l'API dont le role est d'exposer les services au monde extérieure. exemple : un internaute récupère le front dans une application qui va etre récupérer dans le navigateur et exécuter par le navigateur et ensuite il y'a des API pour chercher des données donc les API sont accessibles au grand public (exception intranet ou il faut un compte).
 
-@get: pour annoter la méthode et non la class, il fait partie des méthodes de mapping pour chacun des verbes HTTP. Fait partie d'une des dépendances de spring. Pour atteindre la méthode, il faut spécifier le chemin exacte pour que la méthode soit exécuter (entre les parenthèses on spécifie une chaine de caractère qui va etre le chemin a appeler pour atteindre le service)
+@get: pour annoter la méthode et non la class, il fait partie des méthodes de mapping pour chacun des verbes HTTP. Fait partie d'une des dépendances de spring. Pour atteindre la méthode, il faut spécifier le chemin exacte pour que la méthode soit exécuter (entre les parenthèses on spécifie une chaine de caractère qui va etre le chemin a appeler pour atteindre le service). 
 
+le format JSON : format d'échange privilégié dans le monde est le JSON, cad toutes les données vont retourné un JSON. En java michel jackson c'est cette librairie ou spring s'appuie pour convertir les objets java en une chaine de caractère au format JSON. C'est donc fait automatiquement. 
 
+Pour mon application on écrit des classes qui vont représenter les données de l'application, des articles, des videos, des photos etc.. 
+
+Creation de compte  submit dans le front, angular va transfomer login et mdp en un json et va envoyé ce json a l'api et le travail de l'API est de convertir ce json en un objet java car on va plus manipuler le json directement mais sa représentation en une instance objet java de la classe. 
 
 
 Comme indiqué précédemment le but de l'application est d’aider et sensibiliser les consommateurs à se préserver des situations litigieuses et à prendre leurs précautions pour éviter les abus de certains professionnels. Enfin, apprendre à déceler les offres trompeuses sur internet.
