@@ -19,4 +19,9 @@ De plus, ce dernier permet en fait de montrer que lâ€™utilisateur ne pourra accÃ
 
 Concernant le site map .....
 
+![Sitemap vpd (5) (3) (2) (1)](https://user-images.githubusercontent.com/94375151/161577997-ec62e815-84cb-4fd7-9562-11a7978afcbc.jpg)
+
+
+
+
 
