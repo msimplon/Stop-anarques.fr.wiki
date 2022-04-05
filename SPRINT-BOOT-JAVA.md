@@ -1,4 +1,7 @@
-Tout d'abord j'ai crée un nouveau projet dans l'IDE Eclipse et j'ai ajouté les dépendances nécessaires 
+Pour concevoir mon application, j'ai utilisé Spring Boot du framework Spring qui est un sous projet de Spring qui vise à rendre Spring plus facile d'utilisation en élimant plusieurs étapes de configuration. L'objectif de Spring Boot est de permettre aux développeurs de se concentrer sur des tâches techniques et non des tâches de configurations,
+
+
+La première étape implique de générer la base de votre projet. J'ai donc crée un nouveau projet dans l'IDE Eclipse et j'ai ajouté les dépendances nécessaires 
 ![image](https://user-images.githubusercontent.com/94375151/161389844-6c9e4e55-5758-4e58-ba1c-8aded75fb456.png)
 
 
