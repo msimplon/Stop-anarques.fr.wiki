@@ -1,2 +1,11 @@
 Tout d'abord j'ai crée un nouveau projet dans l'IDE Eclipse et j'ai ajouté les dépendances nécessaires 
 ![image](https://user-images.githubusercontent.com/94375151/161389844-6c9e4e55-5758-4e58-ba1c-8aded75fb456.png)
+
+
+Par la suite, j'ai insérer mes notations @controler et les @mapping une fois toutes les classes créées. Le @maping permet de faire la liaison entre le code java qui peut être exécuter et le monde extérieur. Autrement dit, j'ai effectué une opération de mapping entre la méthode HTPP et le code JAVA.
+
+Le @restControler quant à lui permet d'exposer au monde extérieur des services et c'est notre point d'entrée de mon back-end.  
+
+![CaptureSpringboot](https://user-images.githubusercontent.com/94375151/161726765-9da86d72-d069-4279-93b1-13cc10c7772e.PNG)
+
+
