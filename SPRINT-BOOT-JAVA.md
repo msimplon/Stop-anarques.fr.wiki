@@ -1,4 +1,4 @@
-Pour concevoir mon application, j'ai utilisé Spring Boot du framework Spring qui est un sous projet de Spring qui vise à rendre Spring plus facile d'utilisation en élimant plusieurs étapes de configuration. L'objectif de Spring Boot est de permettre aux développeurs de se concentrer sur des tâches techniques et non des tâches de configurations,
+Pour concevoir mon application, j'ai utilisé Spring Boot du framework Spring qui est un sous projet de Spring qui vise à rendre Spring plus facile d'utilisation en éliminant plusieurs étapes de configuration. L'objectif de Spring Boot est de permettre aux développeurs de se concentrer sur des tâches techniques et non des tâches de configurations,
 
 
 La première étape implique de générer la base de votre projet. J'ai donc crée un nouveau projet dans l'IDE Eclipse et j'ai ajouté les dépendances nécessaires 
@@ -10,14 +10,12 @@ Par la suite, j'ai insérer mes notations @controler et les @mapping dans ma cla
 
 Le @maping permet de faire la liaison entre le code java qui peut être exécuter et le monde extérieur. Autrement dit, j'ai effectué une opération de mapping entre la méthode HTPP et le code JAVA.
 
-Le @restControler quant à lui permet d'exposer au monde extérieur des services et c'est notre point d'entrée de mon back-end.  
+Le @restControler quant à lui permet d'exposer au monde extérieur des services et c'est le point d'entrée de notre back-end.  
 
 ![CaptureSpringboot](https://user-images.githubusercontent.com/94375151/161726765-9da86d72-d069-4279-93b1-13cc10c7772e.PNG)
 
 
-L'annotation @CrossOrigin(origins = "http://localhost:8080", maxAge = 3600) permet de favoriser une communication distante entre le client et le serveur, c'est-à-dire lorsque le client et le serveur sont déployés dans deux serveurs distincts, ce qui permet d'éviter des problèmes réseaux.
-
-Compiler et déployer l'application dans Tomcat. Vous pouvez utiliser n'importe quel client REST pour faire les tests. Pour le cas présent, j'utilise Postman. Voici la procédure pour teser:
+L'annotation @CrossOrigin(origins = "http://localhost:8080", maxAge = 3600) permet de favoriser une communication distante entre le client et le serveur, c'est-à-dire lorsque le client et le serveur sont déployés dans deux serveurs distincts, ce qui permet d'éviter des problèmes réseaux. Compiler et déployer l'application dans Tomcat. Vous pouvez utiliser n'importe quel client REST pour faire les tests. Pour le cas présent, j'utilise Postman. Voici la procédure pour teser:
 
 l'annotation @GetMapping permet de traiter les requêtes HTTP GET.
 
