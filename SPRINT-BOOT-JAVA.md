@@ -6,7 +6,9 @@ La première étape implique de générer la base de votre projet. J'ai donc cr�
 
 Pour mettre en place le service d'extraction, il nous faut un objet utilisateur (User). Nous aimerions aussi connaître les rôles de chaque utilisateur, par exemple s'il est administrateur (ROLE_ADMIN) ou simple utilisateur (ROLE_USER) de l'application. Il faudra donc aussi créer un objet Role pour stocker ces informations.
 
-Par la suite, j'ai insérer mes notations @controler et les @mapping une fois toutes les classes créées. Le @maping permet de faire la liaison entre le code java qui peut être exécuter et le monde extérieur. Autrement dit, j'ai effectué une opération de mapping entre la méthode HTPP et le code JAVA.
+Par la suite, j'ai insérer mes notations @controler et les @mapping dans ma classe dans un package nommé "controller". La classe "controller" est un contrôleur utilitaire qui va nous renseigner automatiquement dès le démarrage du client si le serveur est actif. 
+
+Le @maping permet de faire la liaison entre le code java qui peut être exécuter et le monde extérieur. Autrement dit, j'ai effectué une opération de mapping entre la méthode HTPP et le code JAVA.
 
 Le @restControler quant à lui permet d'exposer au monde extérieur des services et c'est notre point d'entrée de mon back-end.  
 
