@@ -1,5 +1,10 @@
-on va initialiser la base de données par des scripts et se connecter dessus sans faire aucune déclaration ni aucune configuration de la datasource. C'est un des avantages de Spring Boot.
 
-Il faut remarquer que jusqu'à présent, il n'y a eu aucune configuration concernant Hibernate pour le mapping objet relationnel. Le simple fait d'avoir déclaré une base de données H2 dans le pom.xml fait que Spring Boot configure HibernateEntityManager pour nous. Grâce aux annotations appliquées sur chaque objet model, Hibernate va transformer chaque entité ou association en une table et créer dans la foulée la base de données.
+Application.properties : spring va chercher ce fichier au démarrage, ca permet à l'api de se co à la bdd pour faire els opérations qu'on lui demande de faire dans l'api  (select, update, insert). C'est donc un fichier avec des propriétés. 
+Notre API et notre base de données sont séparer c'est pas les mêmes applicatifs ni même programmes mais pour sauvegarder et récupérer des données quil fait que l'api soit en mesure d'établir une connexion avec la BDD. Donc typiquement le fichier de configuration le fichier va contenir 3 ligne avec l'adresse l'url pour situer ou se trouve la bdd et préciser le type.
 
-Voici le script de l'initialisation de la base de données nommée data.sql. Ce script doit être déposé dans le répertoire de gestion des ressources src/main/resources. Spring Boot va automatiquement l'utiliser pour initialiser la base de données au démarrage de l'application, pas besoin de déclarer une datasource.
+Notre API et notre base de données sont séparer c'est pas les mêmes applicatifs ni même programmes mais pour sauvegarder et récupérer des données quil fait que l'api soit en mesure d'établir une connexion avec la BDD. Donc typiquement le fichier de configuration le fichier va contenir 3 ligne avec l'adresse l'url pour situer ou se trouve la bdd et préciser le type.
+
+
+Démarche : j'ai crée une entité, un repository , la couche service avec l'interface et la class à écrire et son implémentation et le controller. Le service doit etre avant l'implémentation car l'implémentation référence le service. Ils sont exécuter dans cet ordre car dans le code même l'interface repository doit référencé l'entité. Dans le service je fait une référence au repository donc il faut que le repository puisse exister. 
+
+
